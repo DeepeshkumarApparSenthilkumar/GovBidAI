@@ -3,6 +3,8 @@
 
 # Local data
 data/
+!data/documents/
+!data/documents/.gitkeep
 *.db
 
 # Python
