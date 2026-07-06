@@ -130,6 +130,6 @@ The multi-agent architecture, MCP server wrapping the official SAM.gov API, and 
 
 ---
 
-*Repository:* https://github.com/YOUR_USERNAME/govbid-ai  
+*Repository:* https://github.com/DeepeshkumarApparSenthilkumar/GovBidAI  
 *Demo:* https://govbid-ai.streamlit.app (or see video)  
 *Author:* Deepesh Kumar Appar Senthilkumar, M.S. AI @ Illinois Institute of Technology

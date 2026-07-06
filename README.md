@@ -122,7 +122,7 @@ The system runs without a SAM.gov key using realistic mock data.
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/govbid-ai.git
+git clone https://github.com/DeepeshkumarApparSenthilkumar/GovBidAI.git
 cd govbid-ai
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
