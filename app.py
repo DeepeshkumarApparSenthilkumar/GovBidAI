@@ -16,11 +16,7 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
-try:
-    import nest_asyncio
-    nest_asyncio.apply()
-except ImportError:
-    pass
+import concurrent.futures
 
 # Ensure the repo root is importable
 sys.path.insert(0, os.path.dirname(__file__))
@@ -220,7 +216,11 @@ def _run_agent(user_message: str, session_id: str) -> str:
 
             return "\n".join(response_parts) if response_parts else _fallback_response(user_message)
 
-        return asyncio.run(_run_async())
+        def _run_in_thread():
+            return asyncio.run(_run_async())
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
+            return executor.submit(_run_in_thread).result(timeout=120)
 
     except ImportError:
         return _fallback_response(user_message)
