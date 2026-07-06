@@ -228,7 +228,7 @@ information dramatically improves filtering accuracy.
 
 bid_scanner_agent = Agent(
     name="bid_scanner_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash",
     description=(
         "Searches SAM.gov for federal contract opportunities (RFPs, RFQs, Sources Sought) "
         "matching the contractor's profile. Scores results for relevance, checks deadlines, "

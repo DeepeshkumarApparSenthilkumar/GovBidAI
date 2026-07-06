@@ -93,7 +93,7 @@ IMPORTANT REMINDERS:
 
 root_agent = Agent(
     name="govbid_orchestrator",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash",
     description=(
         "GovBid.AI root orchestrator. Routes user requests to specialist agents for "
         "SAM.gov opportunity search, RFP analysis, win probability assessment, and "

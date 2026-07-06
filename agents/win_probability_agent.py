@@ -280,7 +280,7 @@ A single win can pay for many losing proposals — help the user understand port
 
 win_probability_agent = Agent(
     name="win_probability_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash",
     description=(
         "Estimates win probability for specific contract opportunities based on company fit, "
         "past performance, incumbent status, and historical award patterns from USASpending.gov. "

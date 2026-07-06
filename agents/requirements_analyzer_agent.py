@@ -388,7 +388,7 @@ IMPORTANT PRINCIPLES:
 
 requirements_analyzer_agent = Agent(
     name="requirements_analyzer_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash",
     description=(
         "Parses federal solicitation text to extract compliance requirements, technical requirements, "
         "evaluation criteria, and red flags. Scores contractor fit and provides GO/NO-GO recommendation."

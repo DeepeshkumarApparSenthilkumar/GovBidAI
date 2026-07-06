@@ -391,7 +391,7 @@ performance period, value, and a point of contact. These are all required fields
 
 proposal_drafter_agent = Agent(
     name="proposal_drafter_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash",
     description=(
         "Generates compliant federal proposal sections (Executive Summary, Technical Approach, "
         "Past Performance, Management Approach) based on RFP requirements and company profile. "
